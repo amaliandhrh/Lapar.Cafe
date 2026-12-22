@@ -1,0 +1,537 @@
+/* =========================================
+   OUR STORY PAGE
+========================================= */
+
+/* STORY HERO */
+
+.story-hero {
+    padding: 75px 8% 65px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.story-hero-text h1 {
+    font-family: var(--heading);
+    font-size: clamp(55px, 6.5vw, 88px);
+    line-height: 0.98;
+    letter-spacing: -4px;
+    margin: 20px 0;
+}
+
+.story-hero-text h1 em {
+    font-family: var(--accent-font);
+    color: var(--brown);
+}
+
+.story-hero-text > p:not(.eyebrow) {
+    max-width: 420px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.story-hero-image {
+    height: 470px;
+    position: relative;
+}
+
+.story-image-caption {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    background: var(--paper);
+    padding: 10px 15px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* INTRODUCTION */
+
+.story-introduction {
+    padding: 85px 8%;
+    display: grid;
+    grid-template-columns: 0.6fr 1.4fr;
+    gap: 50px;
+    background: var(--cream);
+}
+
+.story-intro-label {
+    padding-top: 12px;
+}
+
+.story-intro-content h2,
+.story-concept-content h2,
+.story-food-heading h2,
+.story-values-heading h2 {
+    font-family: var(--heading);
+    font-size: clamp(45px, 5.5vw, 72px);
+    line-height: 1.03;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.story-intro-content h2 em,
+.story-concept-content h2 em,
+.story-food-heading h2 em,
+.story-values-heading h2 em {
+    font-family: var(--accent-font);
+    color: var(--brown);
+}
+
+.story-intro-content p,
+.story-concept-content p:not(.eyebrow) {
+    max-width: 580px;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+
+/* CONCEPT */
+
+.story-concept {
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.story-concept-image {
+    height: 450px;
+}
+
+.story-concept-content .btn-primary {
+    margin-top: 12px;
+}
+
+
+/* FOOD IDENTITY */
+
+.story-food-identity {
+    padding: 80px 8%;
+    background: var(--cream);
+}
+
+.story-food-heading {
+    margin-bottom: 35px;
+}
+
+.story-food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.story-food-card {
+    padding: 28px 25px;
+    border-right: 1px solid var(--line);
+}
+
+.story-food-card:last-child {
+    border-right: none;
+}
+
+.story-food-number {
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 28px;
+}
+
+.story-food-card h3 {
+    font-family: var(--heading);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.story-food-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* PHILOSOPHY */
+
+.story-philosophy {
+    padding: 90px 8%;
+    background: var(--brown);
+    color: var(--cream);
+    text-align: center;
+}
+
+.story-philosophy .eyebrow {
+    color: var(--caramel);
+}
+
+.story-philosophy h2 {
+    font-family: var(--heading);
+    font-size: clamp(38px, 5.5vw, 70px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.story-philosophy h2 em {
+    font-family: var(--accent-font);
+    color: var(--caramel);
+}
+
+.story-philosophy > p:last-child {
+    max-width: 550px;
+    margin: auto;
+    color: #F0E5D9;
+    font-size: 13px;
+}
+
+
+/* VALUES */
+
+.story-values {
+    padding: 85px 8%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+}
+
+.story-values-heading h2 {
+    font-size: clamp(42px, 5vw, 65px);
+}
+
+.story-value {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.story-value:first-child {
+    border-top: 1px solid var(--line);
+}
+
+.story-value > span {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--brown);
+}
+
+.story-value h3 {
+    font-family: var(--heading);
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.story-value p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* FINAL SECTION */
+
+.story-final {
+    background: var(--dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.story-final .eyebrow {
+    color: var(--caramel);
+}
+
+.story-final h2 {
+    font-family: var(--heading);
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1;
+    margin: 20px 0 28px;
+}
+
+.story-final h2 em {
+    font-family: var(--accent-font);
+    color: var(--caramel);
+}
+
+.story-final-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.story-order-link {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--caramel);
+    padding-bottom: 5px;
+}
+
+
+/* STORY TABLET */
+
+@media (max-width: 1000px) {
+
+    .story-hero,
+    .story-concept {
+        gap: 30px;
+    }
+
+    .story-hero-image {
+        height: 380px;
+    }
+
+    .story-concept-image {
+        height: 370px;
+    }
+
+    .story-introduction,
+    .story-values {
+        gap: 30px;
+    }
+
+}
+
+
+/* STORY MOBILE */
+
+@media (max-width: 650px) {
+
+    .story-hero {
+        padding: 50px 6%;
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .story-hero-text h1 {
+        font-size: 57px;
+    }
+
+    .story-hero-image {
+        height: 320px;
+    }
+
+    .story-introduction {
+        padding: 60px 6%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .story-intro-content h2,
+    .story-concept-content h2,
+    .story-food-heading h2,
+    .story-values-heading h2 {
+        font-size: 45px;
+    }
+
+    .story-concept {
+        padding: 60px 6%;
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .story-concept-image {
+        height: 310px;
+    }
+
+    .story-food-identity {
+        padding: 60px 6%;
+    }
+
+    .story-food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story-food-card {
+        padding: 23px 5px;
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .story-food-card:last-child {
+        border-bottom: none;
+    }
+
+    .story-food-number {
+        margin-bottom: 12px;
+    }
+
+    .story-philosophy {
+        padding: 65px 6%;
+    }
+
+    .story-values {
+        padding: 60px 6%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .story-final {
+        padding: 65px 6%;
+    }
+
+    .story-final h2 {
+        font-size: 53px;
+    }
+
+}
+
+/* =========================================
+   NEW STORY PAGE SECTIONS
+========================================= */
+
+/* FOOD NOTE */
+
+.story-food-note {
+    margin-top: 45px;
+    padding: 22px 15px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    text-align: center;
+}
+
+.story-food-note p {
+    margin: 0;
+    font-family: var(--body-font);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--brown);
+    line-height: 1.8;
+}
+
+
+/* AMBIENCE SECTION */
+
+.story-ambience {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+    padding: 110px 8%;
+    background: var(--paper);
+}
+
+.story-ambience-image {
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+}
+
+.story-ambience-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.story-ambience-image:hover img {
+    transform: scale(1.04);
+}
+
+.story-ambience-content {
+    max-width: 520px;
+}
+
+.story-ambience-content h2 {
+    margin: 20px 0;
+    font-family: var(--heading);
+    font-size: clamp(38px, 4.5vw, 65px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    color: var(--dark);
+}
+
+.story-ambience-content h2 em {
+    color: var(--brown);
+}
+
+.story-ambience-content p:not(.eyebrow) {
+    font-family: var(--body-font);
+    font-size: 13px;
+    line-height: 2;
+    color: var(--muted);
+    margin-bottom: 17px;
+}
+
+
+/* VALUES DESCRIPTION */
+
+.story-values-description {
+    max-width: 450px;
+    margin-top: 25px;
+    font-family: var(--body-font);
+    font-size: 13px;
+    line-height: 2;
+    color: var(--muted);
+}
+
+
+/* FINAL DESCRIPTION */
+
+.story-final-description {
+    max-width: 550px;
+    margin: 20px auto 30px;
+    font-family: var(--body-font);
+    font-size: 13px;
+    line-height: 2;
+    color: var(--muted);
+    text-align: center;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .story-ambience {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 75px 7%;
+    }
+
+    .story-ambience-image {
+        height: 420px;
+    }
+
+    .story-ambience-content {
+        max-width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .story-ambience {
+        padding: 60px 6%;
+        gap: 30px;
+    }
+
+    .story-ambience-image {
+        height: 300px;
+    }
+
+    .story-food-note {
+        margin-top: 30px;
+        padding: 18px 10px;
+    }
+
+    .story-food-note p {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .story-values-description,
+    .story-final-description {
+        font-size: 12px;
+    }
+
+}
