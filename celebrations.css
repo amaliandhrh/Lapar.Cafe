@@ -1,0 +1,755 @@
+
+/* =========================================
+   #LAPAR CAFE - CELEBRATIONS
+========================================= */
+
+
+/* GENERAL */
+
+.celebration-hero,
+.celebration-intro,
+.celebration-packages,
+.celebration-includes,
+.celebration-booking,
+.celebration-final {
+    position: relative;
+    overflow: hidden;
+}
+
+.celebration-hero h1,
+.celebration-intro h2,
+.celebration-section-heading h2,
+.includes-heading h2,
+.booking-intro h2,
+.celebration-final h2 {
+    font-family: var(--heading);
+    font-weight: 500;
+    line-height: 1.12;
+}
+
+.celebration-hero h1 span,
+.celebration-intro h2 span,
+.celebration-section-heading h2 span,
+.includes-heading h2 span,
+.booking-intro h2 span,
+.celebration-final h2 span {
+    color: var(--brown);
+    font-style: italic;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.celebration-hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 100px 9%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(30, 25, 20, 0.78),
+            rgba(30, 25, 20, 0.18)
+        ),
+        url("https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=2000&q=90")
+        center/cover no-repeat;
+    color: var(--paper);
+}
+
+.celebration-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(25, 20, 15, 0.18),
+        transparent
+    );
+}
+
+.celebration-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 690px;
+}
+
+.celebration-hero .eyebrow {
+    color: var(--caramel);
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+
+.celebration-hero h1 {
+    font-size: clamp(48px, 6vw, 82px);
+    margin-bottom: 25px;
+    color: var(--paper);
+}
+
+.celebration-hero h1 span {
+    color: #D9B98F;
+}
+
+.celebration-hero-content > p:not(.eyebrow) {
+    max-width: 470px;
+    color: rgba(255, 255, 255, 0.83);
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.celebration-hero .btn-primary {
+    display: inline-block;
+}
+
+.hero-side-note {
+    position: absolute;
+    right: 5%;
+    bottom: 45px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 10px;
+    letter-spacing: 4px;
+    writing-mode: vertical-rl;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.celebration-intro {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 9%;
+    padding: 115px 10%;
+    background: var(--paper);
+}
+
+.celebration-intro-image {
+    height: 520px;
+    overflow: hidden;
+}
+
+.celebration-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.celebration-intro-image:hover img {
+    transform: scale(1.04);
+}
+
+.celebration-intro-content .eyebrow {
+    margin-bottom: 22px;
+}
+
+.celebration-intro-content h2 {
+    font-size: clamp(43px, 5vw, 65px);
+    margin-bottom: 28px;
+    color: var(--dark);
+}
+
+.celebration-intro-content > p:not(.eyebrow) {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.celebration-intro-content .text-link {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   PACKAGES
+========================================= */
+
+.celebration-packages {
+    padding: 105px 8%;
+    background: var(--cream);
+}
+
+.celebration-section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 60px;
+}
+
+.celebration-section-heading .eyebrow {
+    margin-bottom: 20px;
+}
+
+.celebration-section-heading h2 {
+    font-size: clamp(40px, 5vw, 60px);
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.celebration-section-heading > p:last-child {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.celebration-package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.celebration-package-card {
+    background: var(--paper);
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.celebration-package-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 40px rgba(41, 37, 31, 0.12);
+}
+
+.package-image {
+    position: relative;
+    height: 270px;
+    overflow: hidden;
+}
+
+.package-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.celebration-package-card:hover .package-image img {
+    transform: scale(1.07);
+}
+
+.package-number {
+    position: absolute;
+    bottom: 18px;
+    left: 20px;
+    color: white;
+    font-family: var(--accent-font);
+    font-size: 30px;
+}
+
+.package-content {
+    padding: 30px 27px 35px;
+}
+
+.package-content .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.package-content h3 {
+    font-family: var(--heading);
+    font-size: 27px;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.package-content > p:not(.eyebrow) {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+    min-height: 95px;
+}
+
+.package-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 22px 0 25px;
+    border-top: 1px solid var(--line);
+}
+
+.package-content li {
+    font-size: 12px;
+    color: var(--muted);
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.package-content li::before {
+    content: "✦";
+    color: var(--brown);
+    margin-right: 10px;
+}
+
+.package-content .text-link {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   WHAT WE OFFER
+========================================= */
+
+.celebration-includes {
+    padding: 105px 9%;
+    background: var(--dark);
+    color: var(--paper);
+}
+
+.includes-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 65px;
+}
+
+.includes-heading .eyebrow {
+    color: var(--caramel);
+    margin-bottom: 20px;
+}
+
+.includes-heading h2 {
+    font-size: clamp(42px, 5vw, 62px);
+    margin-bottom: 20px;
+    color: var(--paper);
+}
+
+.includes-heading h2 span {
+    color: var(--caramel);
+}
+
+.includes-heading > p:last-child {
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.includes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.include-item {
+    padding: 30px 22px;
+    border: 1px solid rgba(255, 255, 255, 0.17);
+    text-align: center;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.include-item:hover {
+    background: rgba(255, 255, 255, 0.07);
+    transform: translateY(-6px);
+}
+
+.include-icon {
+    display: block;
+    font-size: 34px;
+    color: var(--caramel);
+    margin-bottom: 22px;
+}
+
+.include-item h3 {
+    font-family: var(--heading);
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 13px;
+}
+
+.include-item p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.includes-note {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 11px;
+    margin-top: 45px;
+}
+
+
+/* =========================================
+   BOOKING SECTION
+========================================= */
+
+.celebration-booking {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 8%;
+    padding: 115px 9%;
+    background: var(--paper);
+    align-items: start;
+}
+
+.booking-intro {
+    position: sticky;
+    top: 100px;
+}
+
+.booking-intro .eyebrow {
+    margin-bottom: 20px;
+}
+
+.booking-intro h2 {
+    font-size: clamp(43px, 5vw, 64px);
+    color: var(--dark);
+    margin-bottom: 25px;
+}
+
+.booking-intro > p:not(.eyebrow) {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 370px;
+}
+
+.booking-note {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    margin-top: 35px;
+    padding: 20px;
+    background: var(--cream);
+    border-left: 3px solid var(--brown);
+}
+
+.booking-note span {
+    color: var(--brown);
+    font-size: 20px;
+}
+
+.booking-note p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.booking-form-wrapper {
+    width: 100%;
+}
+
+.celebration-form {
+    padding: 42px;
+    background: white;
+    border: 1px solid var(--line);
+    box-shadow: 0 15px 45px rgba(41, 37, 31, 0.06);
+}
+
+.booking-form-heading {
+    margin-bottom: 30px;
+}
+
+.booking-form-heading .eyebrow {
+    margin-bottom: 10px;
+}
+
+.booking-form-heading h3 {
+    font-family: var(--heading);
+    font-size: 29px;
+    font-weight: 500;
+    color: var(--dark);
+}
+
+.booking-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--dark);
+    font-family: var(--body-font);
+    font-size: 12px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--brown);
+    box-shadow: 0 0 0 3px rgba(139, 99, 75, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.booking-agreement {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 28px 0;
+    font-size: 11px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.booking-agreement input {
+    margin-top: 3px;
+    accent-color: var(--brown);
+}
+
+.booking-submit-btn {
+    width: 100%;
+    padding: 17px 22px;
+    background: var(--dark);
+    color: white;
+    border: none;
+    font-family: var(--body-font);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.booking-submit-btn:hover {
+    background: var(--brown);
+    transform: translateY(-2px);
+}
+
+.booking-disclaimer {
+    text-align: center;
+    margin-top: 15px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+
+/* =========================================
+   BOOKING SUCCESS
+========================================= */
+
+.booking-success {
+    padding: 65px 35px;
+    background: white;
+    border: 1px solid var(--line);
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(41, 37, 31, 0.06);
+}
+
+.booking-success[hidden] {
+    display: none;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: var(--cream);
+    color: var(--brown);
+    font-size: 28px;
+}
+
+.booking-success .eyebrow {
+    margin-bottom: 15px;
+}
+
+.booking-success h3 {
+    font-family: var(--heading);
+    font-size: 40px;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.booking-success > p:not(.eyebrow) {
+    max-width: 400px;
+    margin: 0 auto 25px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.booking-success button {
+    padding: 14px 25px;
+    background: var(--dark);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: var(--body-font);
+    font-size: 12px;
+    transition: background 0.3s ease;
+}
+
+.booking-success button:hover {
+    background: var(--brown);
+}
+
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.celebration-final {
+    padding: 100px 20px;
+    background: var(--cream);
+    text-align: center;
+}
+
+.celebration-final .eyebrow {
+    margin-bottom: 20px;
+}
+
+.celebration-final h2 {
+    font-size: clamp(40px, 5vw, 62px);
+    color: var(--dark);
+    margin-bottom: 30px;
+}
+
+.celebration-final h2 span {
+    color: var(--brown);
+}
+
+.celebration-final .btn-primary {
+    display: inline-block;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .celebration-intro {
+        gap: 5%;
+        padding: 85px 7%;
+    }
+
+    .celebration-package-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .includes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .celebration-booking {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 85px 7%;
+    }
+
+    .booking-intro {
+        position: static;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .celebration-hero {
+        min-height: 570px;
+        padding: 85px 7%;
+        background-position: 60% center;
+    }
+
+    .celebration-hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-side-note {
+        display: none;
+    }
+
+    .celebration-intro {
+        grid-template-columns: 1fr;
+        padding: 70px 7%;
+        gap: 35px;
+    }
+
+    .celebration-intro-image {
+        height: 350px;
+    }
+
+    .celebration-packages {
+        padding: 75px 7%;
+    }
+
+    .celebration-package-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .package-image {
+        height: 250px;
+    }
+
+    .package-content > p:not(.eyebrow) {
+        min-height: auto;
+    }
+
+    .celebration-includes {
+        padding: 75px 7%;
+    }
+
+    .includes-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .include-item {
+        padding: 25px 14px;
+    }
+
+    .include-item h3 {
+        font-size: 18px;
+    }
+
+    .celebration-booking {
+        padding: 75px 6%;
+    }
+
+    .celebration-form {
+        padding: 27px 20px;
+    }
+
+    .booking-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .celebration-final {
+        padding: 75px 20px;
+    }
+
+}
