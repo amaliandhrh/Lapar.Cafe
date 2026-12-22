@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="#Lapar Cafe, Western Food, Local Food, Fusion Cafe, Food and Beverage" />
+    <meta name="description" content="#Lapar. Cafe offers a modern dining experience with delicious Western and local fusion dishes." />
+    <meta name="author" content="IMD318 Group Project - #Lapar. Cafe" />
+
+    <title>Gallery | #Lapar. Cafe</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+
+<div class="announcement-bar">
+    <div class="announcement-track">
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+        <span>#Lapar.Cafe #Lapar.Cafe</span>
+    </div>
+</div>
+
+
+<!-- HEADER & NAVIGATION -->
+
+<header class="site-header">
+    <div class="nav-wrap">
+
+        <a href="index.html" class="brand">
+            <span class="brand-name">#Lapar.</span>
+            <span class="brand-subtitle">CAFE</span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="story.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="loyalty.html">Rewards</a>
+
+            <!-- EXPLORE DROPDOWN -->
+
+            <div class="nav-dropdown">
+
+                <a href="#" class="dropdown-trigger">
+                    Explore <span></span>
+                </a>
+
+                <div class="dropdown-content">
+                    <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                    <a href="calorie-checker.html">Calorie Checker</a>
+                    <a href="perfect-pairing.html">Perfect Pairing</a>
+                    <a href="celebrations.html">Celebrations</a>
+                    <a href="reviews.html">Customer Reviews</a>
+                </div>
+
+            </div>
+
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="ordering.html" class="nav-order">Order Now ↗</a>
+
+    </div>
+</header>
+
+
+<!-- GALLERY HERO -->
+
+<section class="gallery-hero">
+
+    <div class="gallery-hero-content reveal-left">
+
+        <span class="eyebrow">A LITTLE LOOK INTO OUR WORLD</span>
+
+        <h1>
+            Life Looks Better<br />
+            <em>at #Lapar.</em>
+        </h1>
+
+        <p>
+            From delicious plates to lovely faces,
+            here's a little collection of moments
+            that make our café special.
+        </p>
+
+        <a href="#gallery-collections" class="gallery-explore-btn">
+            EXPLORE OUR GALLERY <span>↓</span>
+        </a>
+
+    </div>
+
+    <div class="gallery-hero-image reveal-zoom">
+
+        <img
+            src="images/gallery.jpg"
+            alt="Cozy restaurant atmosphere" />
+
+    </div>
+
+    <div class="gallery-hero-number reveal-right">01 — 03</div>
+
+</section>
+
+
+<!-- GALLERY INTRO -->
+
+<section class="gallery-intro reveal" id="gallery-collections">
+
+    <div>
+
+        <span class="eyebrow">THE #LAPAR. MOMENTS</span>
+
+        <h2>
+            Little Moments,<br />
+            <em>Big Memories.</em>
+        </h2>
+
+    </div>
+
+    <p>
+        Every visit has a story. Take a look around,
+        explore our favourite moments and discover
+        what makes #Lapar. a place to come back to.
+    </p>
+
+</section>
+
+
+<!-- GALLERY SECTIONS -->
+
+<main id="gallery-sections"></main>
+
+
+<!-- FINAL SECTION -->
+
+<section class="gallery-ending reveal">
+
+    <span class="eyebrow">YOUR MOMENT STARTS HERE</span>
+
+    <h2>
+        Make Yourself<br />
+        <em>at Home.</em>
+    </h2>
+
+    <p>
+        Good food tastes even better when shared.
+        We can't wait to create more memories with you.
+    </p>
+
+    <a href="ordering.html" class="btn-primary">
+        ORDER YOUR FAVOURITES ↗
+    </a>
+
+</section>
+
+
+<!-- LIGHTBOX -->
+
+<div class="gallery-lightbox" id="gallery-lightbox">
+
+    <!-- CLOSE BUTTON -->
+
+    <button
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Close">
+
+        &times;
+
+    </button>
+
+
+    <!-- PREVIOUS BUTTON -->
+
+    <button
+        class="lightbox-arrow lightbox-prev"
+        id="lightbox-prev"
+        aria-label="Previous item">
+
+        &#10094;
+
+    </button>
+
+
+    <!-- LIGHTBOX CONTENT -->
+
+    <div class="lightbox-content">
+
+        <div class="lightbox-image-container">
+
+            <img src="" alt="" id="lightbox-image" />
+
+            <video
+                id="lightbox-video"
+                controls="controls"
+                playsinline="playsinline"
+                preload="metadata"
+                style="display: none;">
+            </video>
+
+            <iframe
+                id="lightbox-youtube"
+                src=""
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen="allowfullscreen"
+                style="display: none;">
+            </iframe>
+
+        </div>
+
+
+        <!-- LIGHTBOX INFORMATION -->
+
+        <div class="lightbox-info">
+
+            <div>
+
+                <h3 id="lightbox-title"></h3>
+
+                <p id="lightbox-caption"></p>
+
+            </div>
+
+            <span id="lightbox-counter">01 / 36</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- NEXT BUTTON -->
+
+    <button
+        class="lightbox-arrow lightbox-next"
+        id="lightbox-next"
+        aria-label="Next item">
+
+        &#10095;
+
+    </button>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">#Lapar.</span>
+                <span class="brand-subtitle">CAFE</span>
+            </a>
+
+            <p>
+                Good food. Great mood.
+                Your favourite place for Western
+                and local fusion flavours.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h4>EXPLORE</h4>
+
+            <a href="index.html">Home</a>
+            <a href="story.html">Our Story</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="promotions.html">Promotions</a>
+            <a href="gallery.html">Gallery</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h4>YOUR EXPERIENCE</h4>
+
+            <a href="ordering.html">Online Ordering</a>
+            <a href="build-your-own-meal.html">Build Your Own Meal</a>
+            <a href="perfect-pairing.html">Perfect Pairing</a>
+            <a href="calorie-checker.html">Calorie Checker</a>
+            <a href="loyalty.html">#Lapar Rewards</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h4>GET IN TOUCH</h4>
+
+            <a href="contact.html">Contact Us</a>
+            <a href="celebrations.html">Celebrations</a>
+            <a href="reviews.html">Customer Reviews</a>
+            <a href="group.html">Group Members</a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p>© 2026 #Lapar. Cafe. All Rights Reserved.</p>
+
+        <p>
+            Disclaimer: This website is not the official website
+            of any existing company. It was developed solely for
+            educational purposes as part of the IMD318 group project
+            to learn XHTML and CSS.
+        </p>
+
+        <p>
+            Recommended Browser: Google Chrome (latest version) |
+            Recommended Screen Resolution: 1920 × 1080 pixels |
+            Last Updated: 23 December 2026.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="js/scroll-reveal.js" defer="defer"></script>
+<script src="js/script.js"></script>
+<script src="js/gallery.js"></script>
+
+</body>
+</html>

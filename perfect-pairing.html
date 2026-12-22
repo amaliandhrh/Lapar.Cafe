@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description" content="Create your own food and drink combo at #Lapar. Cafe and enjoy 10% savings with our Perfect Pairing deal." />
+    <meta name="keywords" content="#Lapar Cafe, Western Food, Local Food, Fusion Cafe, Food and Beverage" />
+    <meta name="author" content="IMD318 Group Project - #Lapar. Cafe" />
+
+    <title>Perfect Pairing | #Lapar. Cafe</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/perfect-pairing.css" />
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">#Lapar.</span>
+                <span class="brand-subtitle">CAFE</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="loyalty.html">Rewards</a>
+
+                <!-- EXPLORE DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <a href="#" class="dropdown-trigger">
+                        Explore <span></span>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                        <a href="calorie-checker.html">Calorie Checker</a>
+                        <a href="perfect-pairing.html">Perfect Pairing</a>
+                        <a href="celebrations.html">Celebrations</a>
+                        <a href="reviews.html">Customer Reviews</a>
+                    </div>
+
+                </div>
+
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="ordering.html" class="nav-order">Order Now ↗</a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="pairing-hero">
+            <div class="pairing-hero-content reveal-left">
+                <span class="eyebrow">THE #LAPAR. EXPERIENCE</span>
+
+                <h1>
+                    Create Your<br />
+                    <span>Perfect Pairing.</span>
+                </h1>
+
+                <p>
+                    Your cravings, your choices.
+                    Pair your favourite food with a refreshing drink
+                    and enjoy a little extra savings along the way.
+                </p>
+
+                <a href="#pairing-builder" class="btn-primary">
+                    Start Creating ↗
+                </a>
+            </div>
+
+            <div class="pairing-hero-note reveal-right">
+                <span>01 — FOOD</span>
+                <span>02 — DRINK</span>
+                <span>03 — SAVE MORE</span>
+            </div>
+        </section>
+
+        <!-- INTRO -->
+        <section class="pairing-intro reveal">
+            <div>
+                <span class="eyebrow">MADE BY YOU</span>
+                <h2>Good food tastes<br />better together.</h2>
+            </div>
+
+            <p>
+                Choose one delicious meal and one refreshing drink.
+                Create your own combination and enjoy an exclusive
+                10% discount when you order them together.
+            </p>
+        </section>
+
+        <!-- PAIRING BUILDER -->
+        <section class="pairing-builder" id="pairing-builder">
+
+            <div class="builder-heading reveal">
+                <span class="eyebrow">LET'S MAKE IT YOURS</span>
+                <h2>Build Your Pairing</h2>
+                <p>
+                    Pick your favourite food, choose a drink
+                    and enjoy your combo savings.
+                </p>
+            </div>
+
+            <!-- COMBO VOUCHER -->
+            <div class="combo-voucher reveal-zoom">
+
+                <div class="voucher-left">
+                    <span class="voucher-kicker">
+                        A LITTLE TREAT FROM US
+                    </span>
+
+                    <h3>PAIR MORE,<br />SAVE MORE!</h3>
+
+                    <p>
+                        Your favourite food and drink,
+                        now even better together.
+                    </p>
+
+                    <span class="voucher-code">
+                        PERFECT PAIRING DEAL
+                    </span>
+                </div>
+
+                <div class="voucher-right">
+                    <span class="voucher-off-label">ENJOY</span>
+                    <strong>10%</strong>
+                    <span class="voucher-off-text">OFF</span>
+                    <span class="voucher-condition">
+                        WHEN YOU COMBO
+                    </span>
+                </div>
+
+                <div class="voucher-decoration voucher-circle-one"></div>
+                <div class="voucher-decoration voucher-circle-two"></div>
+
+            </div>
+
+            <!-- FOOD AND DRINK SELECTION -->
+            <div class="selection-grid reveal">
+
+                <!-- FOOD SELECTION -->
+                <div class="selection-section">
+
+                    <div class="selection-top">
+                        <div>
+                            <span class="selection-number">01</span>
+
+                            <div>
+                                <span class="eyebrow">FIRST, THE MAIN CHARACTER</span>
+                                <h3>Choose Your Food</h3>
+                            </div>
+                        </div>
+
+                        <span class="selection-counter" id="food-counter">
+                            01 / 05
+                        </span>
+                    </div>
+
+                    <div class="product-card" id="food-display">
+
+                        <div class="product-image-wrap">
+                            <img id="food-image"
+                                 src=""
+                                 alt="Selected food" />
+                        </div>
+
+                        <div class="product-information">
+                            <span class="product-category">
+                                FOOD SELECTION
+                            </span>
+
+                            <h4 id="food-name">Food Name</h4>
+
+                            <p id="food-description">
+                                Food description
+                            </p>
+
+                            <strong id="food-price">RM0.00</strong>
+
+                            <button class="select-product-btn"
+                                    id="select-food"
+                                    type="button">
+                                Select This Food
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div class="carousel-controls">
+                        <button class="carousel-arrow"
+                                id="food-prev"
+                                type="button"
+                                aria-label="Previous food">
+                            ‹
+                        </button>
+
+                        <div class="carousel-dots" id="food-dots"></div>
+
+                        <button class="carousel-arrow"
+                                id="food-next"
+                                type="button"
+                                aria-label="Next food">
+                            ›
+                        </button>
+                    </div>
+
+                    <p class="selection-status" id="food-status">
+                        No food selected yet.
+                    </p>
+
+                </div>
+
+                <!-- DRINK SELECTION -->
+                <div class="selection-section drink-selection">
+
+                    <div class="selection-top">
+                        <div>
+                            <span class="selection-number">02</span>
+
+                            <div>
+                                <span class="eyebrow">MAKE IT REFRESHING</span>
+                                <h3>Choose Your Drink</h3>
+                            </div>
+                        </div>
+
+                        <span class="selection-counter" id="drink-counter">
+                            01 / 05
+                        </span>
+                    </div>
+
+                    <div class="product-card" id="drink-display">
+
+                        <div class="product-image-wrap drink-image-wrap">
+                            <img id="drink-image"
+                                 src=""
+                                 alt="Selected drink" />
+                        </div>
+
+                        <div class="product-information">
+                            <span class="product-category">
+                                DRINK SELECTION
+                            </span>
+
+                            <h4 id="drink-name">Drink Name</h4>
+
+                            <p id="drink-description">
+                                Drink description
+                            </p>
+
+                            <strong id="drink-price">RM0.00</strong>
+
+                            <button class="select-product-btn"
+                                    id="select-drink"
+                                    type="button">
+                                Select This Drink
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div class="carousel-controls">
+                        <button class="carousel-arrow"
+                                id="drink-prev"
+                                type="button"
+                                aria-label="Previous drink">
+                            ‹
+                        </button>
+
+                        <div class="carousel-dots" id="drink-dots"></div>
+
+                        <button class="carousel-arrow"
+                                id="drink-next"
+                                type="button"
+                                aria-label="Next drink">
+                            ›
+                        </button>
+                    </div>
+
+                    <p class="selection-status" id="drink-status">
+                        No drink selected yet.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- FINAL COMBINATION -->
+            <section class="pairing-preview reveal">
+
+                <div class="preview-heading">
+                    <span class="eyebrow">THE FINAL COMBINATION</span>
+                    <h3>Your Perfect Pairing</h3>
+                    <p>
+                        Your chosen food and drink, together in one combo.
+                    </p>
+                </div>
+
+                <div class="preview-products">
+
+                    <div class="preview-item">
+                        <span class="preview-label">YOUR FOOD</span>
+
+                        <div class="preview-image-box">
+                            <img id="preview-food-image"
+                                 src=""
+                                 alt="Your selected food" />
+
+                            <span id="preview-food-empty">?</span>
+                        </div>
+
+                        <h4 id="preview-food-name">Choose your food</h4>
+                        <p id="preview-food-price">—</p>
+                    </div>
+
+                    <div class="preview-plus">+</div>
+
+                    <div class="preview-item">
+                        <span class="preview-label">YOUR DRINK</span>
+
+                        <div class="preview-image-box">
+                            <img id="preview-drink-image"
+                                 src=""
+                                 alt="Your selected drink" />
+
+                            <span id="preview-drink-empty">?</span>
+                        </div>
+
+                        <h4 id="preview-drink-name">Choose your drink</h4>
+                        <p id="preview-drink-price">—</p>
+                    </div>
+
+                </div>
+
+                <!-- COMBO PRICE SUMMARY -->
+                <div class="combo-price-summary">
+
+                    <div class="price-summary-heading">
+                        <span class="eyebrow">YOUR COMBO SAVINGS</span>
+                        <span class="discount-pill">10% OFF</span>
+                    </div>
+
+                    <div class="price-row">
+                        <span>Original Price</span>
+                        <strong id="original-total">RM0.00</strong>
+                    </div>
+
+                    <div class="price-row discount-row">
+                        <span>Combo Discount (10%)</span>
+                        <strong id="discount-total">−RM0.00</strong>
+                    </div>
+
+                    <div class="price-divider"></div>
+
+                    <div class="final-price-row">
+                        <div>
+                            <span class="eyebrow">YOUR COMBO PRICE</span>
+                            <p>Enjoy more for less!</p>
+                        </div>
+
+                        <h3 id="pairing-total">RM0.00</h3>
+                    </div>
+
+                    <div class="savings-message" id="savings-message">
+                        Choose your food and drink to unlock your savings!
+                    </div>
+
+                </div>
+
+                <!-- ACTIONS -->
+                <div class="preview-actions">
+
+                    <button type="button"
+                            id="surprise-pairing"
+                            class="surprise-btn">
+                        ✦ Surprise Me
+                    </button>
+
+                    <button type="button"
+                            id="reset-pairing"
+                            class="reset-btn">
+                        Reset
+                    </button>
+
+                </div>
+
+                <button type="button"
+                        id="add-pairing-cart"
+                        class="add-pairing-btn"
+                        disabled="disabled">
+                    Select Food &amp; Drink First
+                    <span>↗</span>
+                </button>
+
+                <p class="pairing-message" id="pairing-message"></p>
+
+            </section>
+
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="pairing-final reveal">
+            <span class="eyebrow">GOOD FOOD. GREAT COMPANY.</span>
+
+            <h2>Your next favourite<br />combination awaits.</h2>
+
+            <a href="menu.html" class="btn-secondary">
+                Explore Our Menu ↗
+            </a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-name">#Lapar.</span>
+                    <span class="brand-subtitle">CAFE</span>
+                </a>
+
+                <p>
+                    Good food. Great mood.
+                    Your favourite place for Western
+                    and local fusion flavours.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>YOUR EXPERIENCE</h4>
+                <a href="ordering.html">Online Ordering</a>
+                <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                <a href="perfect-pairing.html">Perfect Pairing</a>
+                <a href="calorie-checker.html">Calorie Checker</a>
+                <a href="loyalty.html">#Lapar Rewards</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>GET IN TOUCH</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="celebrations.html">Celebrations</a>
+                <a href="reviews.html">Customer Reviews</a>
+                <a href="group.html">Group Members</a>
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>© 2026 #Lapar. Cafe. All Rights Reserved.</p>
+
+            <p>
+                Disclaimer: This website is not the official website
+                of any existing company. It was developed solely for
+                educational purposes as part of the IMD318 group project
+                to learn XHTML and CSS.
+            </p>
+
+            <p>
+                Recommended Browser: Google Chrome (latest version) |
+                Recommended Screen Resolution: 1920 × 1080 pixels |
+                Last Updated: 23 December 2026.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/scroll-reveal.js" defer="defer"></script>
+    <script src="js/script.js"></script>
+    <script src="js/perfect-pairing.js"></script>
+
+</body>
+</html>

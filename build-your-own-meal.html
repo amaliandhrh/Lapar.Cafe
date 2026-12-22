@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="#Lapar Cafe, Western Food, Local Food, Fusion Cafe, Food and Beverage" />
+    <meta name="description" content="#Lapar. Cafe offers a modern dining experience with delicious Western and local fusion dishes." />
+    <meta name="author" content="IMD318 Group Project - #Lapar. Cafe" />
+
+    <title>Build Your Own Meal | #Lapar. Cafe</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/build-your-own-meal.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">#Lapar.</span>
+                <span class="brand-subtitle">CAFE</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="loyalty.html">Rewards</a>
+
+                <!-- EXPLORE DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <a href="#" class="dropdown-trigger">
+                        Explore <span></span>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                        <a href="calorie-checker.html">Calorie Checker</a>
+                        <a href="perfect-pairing.html">Perfect Pairing</a>
+                        <a href="celebrations.html">Celebrations</a>
+                        <a href="reviews.html">Customer Reviews</a>
+                    </div>
+
+                </div>
+
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="ordering.html" class="nav-order">Order Now ↗</a>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="build-hero">
+        <div class="build-hero-content reveal-left">
+            <p class="eyebrow">YOUR MEAL, YOUR RULES</p>
+
+            <h1>Build Your<br /><span>Own Meal.</span></h1>
+
+            <p>
+                Create a meal that matches your cravings.
+                Choose your favourite base, protein, sauce
+                and sides. We'll take care of the delicious part!
+            </p>
+
+            <a href="#meal-builder" class="btn-primary">
+                Start Building ↘
+            </a>
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="build-intro reveal">
+        <p class="eyebrow">MADE JUST THE WAY YOU LIKE IT</p>
+
+        <h2>There Are No Rules<br />When It Comes to <span>Good Food.</span></h2>
+
+        <p>
+            Mix your favourite flavours and create a combination
+            that is uniquely yours. Follow the steps below and
+            get your custom meal ready!
+        </p>
+    </section>
+
+    <!-- MEAL BUILDER -->
+    <section class="meal-builder-section" id="meal-builder">
+
+        <div class="meal-builder-layout reveal">
+
+            <!-- LEFT: CUSTOMISATION -->
+            <div class="meal-options">
+
+                <!-- CATEGORY SELECTION -->
+                <div class="meal-step category-step">
+
+                    <div class="step-heading">
+                        <span class="step-number">01</span>
+                        <div>
+                            <h3>Choose Your Category</h3>
+                            <p>What are you craving today?</p>
+                        </div>
+                    </div>
+
+                    <div class="meal-category-buttons">
+
+                        <button type="button"
+                                class="meal-category-btn active"
+                                data-category="local"
+                                aria-pressed="true">
+                            <span>🍚</span>
+                            <strong>Local</strong>
+                            <small>Local favourites</small>
+                        </button>
+
+                        <button type="button"
+                                class="meal-category-btn"
+                                data-category="western"
+                                aria-pressed="false">
+                            <span>🍝</span>
+                            <strong>Western</strong>
+                            <small>Western delights</small>
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- STEP 2: BASE -->
+                <div class="meal-step">
+
+                    <div class="step-heading">
+                        <span class="step-number">02</span>
+                        <div>
+                            <h3 id="base-heading">Choose Your Rice</h3>
+                            <p>Select your favourite base.</p>
+                        </div>
+                    </div>
+
+                    <div class="choice-grid" id="base-options"></div>
+
+                </div>
+
+                <!-- STEP 3: PROTEIN -->
+                <div class="meal-step">
+
+                    <div class="step-heading">
+                        <span class="step-number">03</span>
+                        <div>
+                            <h3>Pick Your Protein</h3>
+                            <p>Choose one protein for your meal.</p>
+                        </div>
+                    </div>
+
+                    <div class="choice-grid" id="protein-options"></div>
+
+                </div>
+
+                <!-- STEP 4: SAUCE / MASAKAN -->
+                <div class="meal-step">
+
+                    <div class="step-heading">
+                        <span class="step-number">04</span>
+                        <div>
+                            <h3 id="sauce-heading">Choose Your Masakan</h3>
+                            <p>Select the flavour you love.</p>
+                        </div>
+                    </div>
+
+                    <div class="choice-grid" id="sauce-options"></div>
+
+                </div>
+
+                <!-- STEP 5: SIDES -->
+                <div class="meal-step">
+
+                    <div class="step-heading">
+                        <span class="step-number">05</span>
+                        <div>
+                            <h3>Add Your Sides</h3>
+                            <p>You can choose more than one side.</p>
+                        </div>
+                    </div>
+
+                    <div class="choice-grid" id="side-options"></div>
+
+                </div>
+
+                <!-- SPECIAL REQUEST -->
+                <div class="meal-step">
+
+                    <div class="step-heading">
+                        <span class="step-number">06</span>
+                        <div>
+                            <h3>Any Special Request?</h3>
+                            <p>Let us know if you have any preferences.</p>
+                        </div>
+                    </div>
+
+                    <textarea id="meal-request"
+                              placeholder="Example: Less spicy, sauce on the side..."></textarea>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT: LIVE SUMMARY -->
+            <aside class="meal-summary">
+
+                <div class="summary-top">
+                    <p class="eyebrow">YOUR CREATION</p>
+                    <h3>Meal Summary</h3>
+                    <p>Here's what you're putting together.</p>
+                </div>
+
+                <div class="summary-details">
+
+                    <div class="summary-row">
+                        <span>Category</span>
+                        <strong id="summary-category">LOCAL MEAL</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span id="summary-base-label">Rice</span>
+                        <strong id="summary-base">White Rice</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Protein</span>
+                        <strong id="summary-protein">Chicken</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span id="summary-sauce-label">Masakan</span>
+                        <strong id="summary-sauce">Masak Merah</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Sides</span>
+                        <strong id="summary-sides">None</strong>
+                    </div>
+
+                    <div class="summary-row" id="summary-request-wrapper" hidden="hidden">
+                        <span>Special Request</span>
+                        <strong id="summary-request"></strong>
+                    </div>
+
+                </div>
+
+                <div class="summary-price">
+                    <span>Estimated Total</span>
+                    <strong id="meal-total">RM9.00</strong>
+                </div>
+
+                <button type="button" id="add-custom-meal"
+                        class="btn-primary">
+                    Add to Cart ↗
+                </button>
+
+                <p class="summary-note">
+                    Your custom meal will be added to your shopping cart.
+                </p>
+
+                <p id="meal-added-message" class="meal-added-message"
+                   hidden="hidden">
+                    Your custom meal has been added to your cart!
+                </p>
+
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="build-final reveal">
+        <p class="eyebrow">GOOD FOOD STARTS WITH YOU</p>
+        <h2>Craving Something <span>Else?</span></h2>
+        <p>Explore our full menu and discover more delicious favourites.</p>
+        <a href="menu.html" class="btn-secondary">Explore Our Menu ↗</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-name">#Lapar.</span>
+                    <span class="brand-subtitle">CAFE</span>
+                </a>
+
+                <p>
+                    Good food. Great mood.
+                    Your favourite place for Western
+                    and local fusion flavours.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>YOUR EXPERIENCE</h4>
+                <a href="ordering.html">Online Ordering</a>
+                <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                <a href="perfect-pairing.html">Perfect Pairing</a>
+                <a href="calorie-checker.html">Calorie Checker</a>
+                <a href="loyalty.html">#Lapar Rewards</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>GET IN TOUCH</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="celebrations.html">Celebrations</a>
+                <a href="reviews.html">Customer Reviews</a>
+                <a href="group.html">Group Members</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 #Lapar. Cafe. All Rights Reserved.</p>
+
+            <p>
+                Disclaimer: This website is not the official website
+                of any existing company. It was developed solely for
+                educational purposes as part of the IMD318 group project
+                to learn XHTML and CSS.
+            </p>
+
+            <p>
+                Recommended Browser: Google Chrome (latest version) |
+                Recommended Screen Resolution: 1920 × 1080 pixels |
+                Last Updated: 23 December 2026.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/scroll-reveal.js" defer="defer"></script>
+    <script src="js/script.js"></script>
+    <script src="js/build-your-own-meal.js"></script>
+
+</body>
+</html>

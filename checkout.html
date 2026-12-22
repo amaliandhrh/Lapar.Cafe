@@ -1,0 +1,532 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="#Lapar Cafe, Western Food, Local Food, Fusion Cafe, Food and Beverage" />
+    <meta name="description" content="#Lapar. Cafe offers a modern dining experience with delicious Western and local fusion dishes." />
+    <meta name="author" content="IMD318 Group Project - #Lapar. Cafe" />
+
+    <title>Checkout | #Lapar. Cafe</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/checkout.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">#Lapar.</span>
+                <span class="brand-subtitle">CAFE</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="loyalty.html">Rewards</a>
+
+                <!-- EXPLORE DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <a href="#" class="dropdown-trigger">
+                        Explore <span></span>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                        <a href="calorie-checker.html">Calorie Checker</a>
+                        <a href="perfect-pairing.html">Perfect Pairing</a>
+                        <a href="celebrations.html">Celebrations</a>
+                        <a href="reviews.html">Customer Reviews</a>
+                    </div>
+
+                </div>
+
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="ordering.html" class="nav-order">Order Now ↗</a>
+
+        </div>
+    </header>
+
+    <!-- CHECKOUT HERO -->
+    <section class="checkout-hero reveal">
+
+        <div>
+            <p class="eyebrow">ONE LAST STEP</p>
+
+            <h1>Complete Your <span>Order.</span></h1>
+
+            <p>
+                You're almost there! Just fill in your details
+                and get ready for something delicious.
+            </p>
+        </div>
+
+        <div class="checkout-hero-decoration">#L</div>
+
+    </section>
+
+    <!-- CHECKOUT CONTENT -->
+    <main class="checkout-section">
+
+        <div class="checkout-layout">
+
+            <!-- LEFT: CHECKOUT FORM -->
+            <section class="checkout-form-section reveal-left">
+
+                <form id="checkout-form">
+
+                    <!-- CUSTOMER INFORMATION -->
+                    <div class="checkout-card">
+
+                        <div class="checkout-card-heading">
+                            <span class="checkout-step">01</span>
+
+                            <div>
+                                <p class="eyebrow">LET'S GET TO KNOW YOU</p>
+                                <h2>Customer Information</h2>
+                            </div>
+                        </div>
+
+                        <div class="checkout-field">
+                            <label for="customer-name">Full Name *</label>
+
+                            <input
+                                type="text"
+                                id="customer-name"
+                                name="customerName"
+                                placeholder="Enter your full name"
+                                required="required" />
+                        </div>
+
+                        <div class="checkout-form-grid">
+
+                            <div class="checkout-field">
+                                <label for="customer-phone">Phone Number *</label>
+
+                                <input
+                                    type="tel"
+                                    id="customer-phone"
+                                    name="customerPhone"
+                                    placeholder="e.g. 0123456789"
+                                    pattern="[0-9+\-\s]{9,15}"
+                                    required="required" />
+                            </div>
+
+                            <div class="checkout-field">
+                                <label for="customer-email">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="customer-email"
+                                    name="customerEmail"
+                                    placeholder="example@email.com"
+                                    required="required" />
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ORDER METHOD -->
+                    <div class="checkout-card reveal">
+
+                        <div class="checkout-card-heading">
+                            <span class="checkout-step">02</span>
+
+                            <div>
+                                <p class="eyebrow">HOW WOULD YOU LIKE IT?</p>
+                                <h2>Order Method</h2>
+                            </div>
+                        </div>
+
+                        <div class="checkout-selected-method">
+
+                            <span id="checkout-method-icon">🚗</span>
+
+                            <div>
+                                <small>YOUR SELECTED METHOD</small>
+                                <strong id="checkout-method-name">Delivery</strong>
+                                <p id="checkout-method-description">
+                                    Your order will be delivered to your address.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <a href="cart.html" class="checkout-change-link">
+                            Change in Cart ↗
+                        </a>
+
+                    </div>
+
+                    <!-- DELIVERY ADDRESS -->
+                    <div class="checkout-card" id="delivery-address-section">
+
+                        <div class="checkout-card-heading">
+                            <span class="checkout-step">03</span>
+
+                            <div>
+                                <p class="eyebrow">WHERE SHOULD WE SEND IT?</p>
+                                <h2>Delivery Address</h2>
+                            </div>
+                        </div>
+
+                        <div class="checkout-field">
+                            <label for="delivery-address">Full Address *</label>
+
+                            <textarea
+                                id="delivery-address"
+                                name="deliveryAddress"
+                                rows="4"
+                                placeholder="House number, street, area and postcode"></textarea>
+                        </div>
+
+                        <div class="checkout-field">
+                            <label for="delivery-note">Delivery Instructions</label>
+
+                            <input
+                                type="text"
+                                id="delivery-note"
+                                name="deliveryNote"
+                                placeholder="e.g. Please call upon arrival (optional)" />
+                        </div>
+
+                    </div>
+
+                    <!-- PAYMENT METHOD -->
+                    <div class="checkout-card">
+
+                        <div class="checkout-card-heading">
+                            <span class="checkout-step">04</span>
+
+                            <div>
+                                <p class="eyebrow">HOW WILL YOU PAY?</p>
+                                <h2>Payment Method</h2>
+                            </div>
+                        </div>
+
+                        <div class="payment-options" id="payment-options">
+
+                            <label class="payment-option">
+                                <input
+                                    type="radio"
+                                    name="paymentMethod"
+                                    value="Cash on Delivery" />
+
+                                <span class="payment-option-icon">💵</span>
+
+                                <span class="payment-option-text">
+                                    <strong>Cash on Delivery</strong>
+                                    <small>Pay when your order arrives.</small>
+                                </span>
+
+                                <span class="payment-radio"></span>
+                            </label>
+
+                            <label class="payment-option">
+                                <input
+                                    type="radio"
+                                    name="paymentMethod"
+                                    value="DuitNow QR" />
+
+                                <span class="payment-option-icon">📱</span>
+
+                                <span class="payment-option-text">
+                                    <strong>DuitNow QR</strong>
+                                    <small>Scan QR code to make payment.</small>
+                                </span>
+
+                                <span class="payment-radio"></span>
+                            </label>
+
+                            <label class="payment-option">
+                                <input
+                                    type="radio"
+                                    name="paymentMethod"
+                                    value="Cash at Counter" />
+
+                                <span class="payment-option-icon">🏪</span>
+
+                                <span class="payment-option-text">
+                                    <strong>Cash at Counter</strong>
+                                    <small>Pay when collecting your order.</small>
+                                </span>
+
+                                <span class="payment-radio"></span>
+                            </label>
+
+                        </div>
+
+                        <!-- QR PAYMENT DISPLAY -->
+                        <div class="qr-payment-section" id="qr-payment-section" hidden="hidden">
+
+                            <div class="qr-payment-heading">
+                                <span>📱</span>
+
+                                <div>
+                                    <strong>Scan to Pay</strong>
+                                    <p>Use your banking app or e-wallet.</p>
+                                </div>
+                            </div>
+
+                            <div class="qr-payment-image">
+                                <img
+                                    src="images/qr.jpg"
+                                    alt="DuitNow QR Payment" />
+                            </div>
+
+                            <p class="qr-payment-total">
+                                Amount to Pay:
+                                <strong id="qr-payment-total">RM0.00</strong>
+                            </p>
+
+                            <p class="qr-payment-instruction">
+                                Scan the QR code above and complete your payment.
+                                This is a demonstration payment section.
+                            </p>
+
+                        </div>
+
+                        <p class="payment-note" id="payment-note">
+                            Please select your preferred payment method.
+                        </p>
+
+                    </div>
+
+                    <!-- SPECIAL REQUEST -->
+                    <div class="checkout-card">
+
+                        <div class="checkout-card-heading">
+                            <span class="checkout-step">05</span>
+
+                            <div>
+                                <p class="eyebrow">ANYTHING ELSE?</p>
+                                <h2>Special Request</h2>
+                            </div>
+                        </div>
+
+                        <div class="checkout-field">
+                            <label for="special-request">
+                                Additional Notes (Optional)
+                            </label>
+
+                            <textarea
+                                id="special-request"
+                                name="specialRequest"
+                                rows="3"
+                                placeholder="Any special instructions for your order?"></textarea>
+                        </div>
+
+                    </div>
+
+                    <!-- TERMS -->
+                    <label class="checkout-terms">
+                        <input type="checkbox" id="agree-terms" required="required" />
+
+                        <span>
+                            I confirm that my order details are correct.
+                        </span>
+                    </label>
+
+                    <p class="checkout-error" id="checkout-error" role="alert"></p>
+
+                    <button type="submit" class="place-order-btn" id="place-order-btn">
+                        Place My Order <span>→</span>
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- RIGHT: ORDER SUMMARY -->
+            <aside class="checkout-summary-section reveal-right">
+
+                <div class="checkout-summary-card">
+
+                    <p class="eyebrow">YOUR DELICIOUS PICKS</p>
+
+                    <h2>Order Summary</h2>
+
+                    <div class="checkout-order-items" id="checkout-order-items">
+                        <!-- JavaScript inserts order items -->
+                    </div>
+
+                    <div class="checkout-summary-divider"></div>
+
+                    <div class="checkout-summary-line">
+                        <span>Items</span>
+                        <strong id="checkout-item-count">0</strong>
+                    </div>
+
+                    <div class="checkout-summary-line">
+                        <span>Subtotal</span>
+                        <strong id="checkout-subtotal">RM0.00</strong>
+                    </div>
+
+                    <div class="checkout-summary-line">
+                        <span>Delivery Fee</span>
+                        <strong id="checkout-delivery-fee">RM0.00</strong>
+                    </div>
+
+                    <div class="checkout-summary-divider"></div>
+
+                    <div class="checkout-summary-total">
+                        <span>Estimated Total</span>
+                        <strong id="checkout-total">RM0.00</strong>
+                    </div>
+
+                    <div class="checkout-summary-message">
+                        <span>♡</span>
+
+                        <p>
+                            Good food is just around the corner.
+                            Thank you for choosing #Lapar. Cafe!
+                        </p>
+                    </div>
+
+                </div>
+
+                <a href="cart.html" class="back-to-cart reveal">
+                    ← Back to Shopping Cart
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- ORDER SUCCESS MODAL -->
+    <div class="order-success-modal" id="order-success-modal" hidden="hidden">
+
+        <div class="success-modal-card">
+
+            <div class="success-icon">✓</div>
+
+            <p class="eyebrow">ORDER COMPLETED</p>
+
+            <h2>Thank You!</h2>
+
+            <p class="success-description">
+                Your order has been placed successfully.
+                We appreciate your support!
+            </p>
+
+            <div class="success-order-number">
+                <small>YOUR ORDER REFERENCE</small>
+                <strong id="success-order-number">LAPAR-000000</strong>
+            </div>
+
+            <div class="success-order-details" id="success-order-details"></div>
+
+            <a href="index.html" class="success-home-btn">
+                Back to Home ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-name">#Lapar.</span>
+                    <span class="brand-subtitle">CAFE</span>
+                </a>
+
+                <p>
+                    Good food. Great mood.
+                    Your favourite place for Western
+                    and local fusion flavours.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>YOUR EXPERIENCE</h4>
+                <a href="ordering.html">Online Ordering</a>
+                <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                <a href="perfect-pairing.html">Perfect Pairing</a>
+                <a href="calorie-checker.html">Calorie Checker</a>
+                <a href="loyalty.html">#Lapar Rewards</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>GET IN TOUCH</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="celebrations.html">Celebrations</a>
+                <a href="reviews.html">Customer Reviews</a>
+                <a href="group.html">Group Members</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 #Lapar. Cafe. All Rights Reserved.</p>
+
+            <p>
+                Disclaimer: This website is not the official website
+                of any existing company. It was developed solely for
+                educational purposes as part of the IMD318 group project
+                to learn XHTML and CSS.
+            </p>
+
+            <p>
+                Recommended Browser: Google Chrome (latest version) |
+                Recommended Screen Resolution: 1920 × 1080 pixels |
+                Last Updated: 23 December 2026.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/scroll-reveal.js" defer="defer"></script>
+    <script src="js/script.js"></script>
+    <script src="js/checkout.js"></script>
+
+</body>
+</html>

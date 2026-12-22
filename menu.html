@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="keywords" content="#Lapar Cafe, Western Food, Local Food, Fusion Cafe, Food and Beverage" />
+    <meta name="description" content="#Lapar. Cafe offers a modern dining experience with delicious Western and local fusion dishes." />
+    <meta name="author" content="IMD318 Group Project - #Lapar. Cafe" />
+
+    <title>Our Menu | #Lapar. Cafe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&amp;display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">#Lapar.</span>
+                <span class="brand-subtitle">CAFE</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="loyalty.html">Rewards</a>
+
+                <!-- EXPLORE DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <a href="#" class="dropdown-trigger">
+                        Explore <span></span>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                        <a href="calorie-checker.html">Calorie Checker</a>
+                        <a href="perfect-pairing.html">Perfect Pairing</a>
+                        <a href="celebrations.html">Celebrations</a>
+                        <a href="reviews.html">Customer Reviews</a>
+                    </div>
+
+                </div>
+
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="ordering.html" class="nav-order">Order Now ↗</a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- MENU HERO -->
+        <section class="menu-hero">
+
+            <div class="menu-hero-content reveal-left">
+                <p class="eyebrow">FRESHLY MADE FOR YOUR CRAVINGS</p>
+
+                <h1>
+                    GOOD FOOD.<br />
+                    <em>GREAT CHOICES.</em>
+                </h1>
+
+                <p>
+                    From comforting Western classics to familiar
+                    local favourites and refreshing drinks,
+                    find something delicious for every craving.
+                </p>
+
+                <a href="#menu-list" class="btn-primary">
+                    EXPLORE THE MENU ↓
+                </a>
+            </div>
+
+            <div class="menu-hero-image reveal-zoom">
+                <img
+                    src="images/table.jpg"
+                    alt="Delicious pasta dish" />
+                <span>MADE FOR YOUR CRAVINGS</span>
+            </div>
+
+        </section>
+
+        <!-- MENU INTRO -->
+        <section class="menu-intro reveal" id="menu-list">
+            <p class="eyebrow">THE #LAPAR MENU</p>
+
+            <h2>
+                WHAT ARE YOU<br />
+                <em>CRAVING TODAY?</em>
+            </h2>
+
+            <p>Take your pick. There's always something good waiting for you.</p>
+        </section>
+
+        <!-- MENU CATALOGUE -->
+        <section class="menu-catalogue">
+
+            <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+
+                <button class="menu-tab active"
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="local-panel"
+                    data-category="local">
+                    Local Favourites
+                </button>
+
+                <button class="menu-tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="western-panel"
+                    data-category="western">
+                    Western
+                </button>
+
+                <button class="menu-tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="beverages-panel"
+                    data-category="beverages">
+                    Beverages
+                </button>
+
+            </div>
+
+            <!-- LOCAL -->
+            <div class="menu-panel active"
+                id="local-panel"
+                role="tabpanel">
+
+                <div class="menu-category-heading reveal">
+                    <div>
+                        <p class="eyebrow">01 / LOCAL SELECTION</p>
+                        <h2>Local <em>Favourites</em></h2>
+                    </div>
+
+                    <p>
+                        Familiar Malaysian-inspired flavours
+                        that feel just like home.
+                    </p>
+                </div>
+
+                <div class="menu-featured-heading reveal">
+                    <span>OUR LOCAL PICKS</span>
+                    <p>Four favourites worth trying.</p>
+                </div>
+
+                <div class="menu-product-grid reveal" id="local-featured"></div>
+
+                <div id="local-subcategories"></div>
+
+            </div>
+
+            <!-- WESTERN -->
+            <div class="menu-panel"
+                id="western-panel"
+                role="tabpanel"
+                hidden="hidden">
+
+                <div class="menu-category-heading reveal">
+                    <div>
+                        <p class="eyebrow">02 / WESTERN SELECTION</p>
+                        <h2>Western <em>Cravings</em></h2>
+                    </div>
+
+                    <p>
+                        Comfort food, classic flavours
+                        and satisfying favourites.
+                    </p>
+                </div>
+
+                <div class="menu-featured-heading reveal">
+                    <span>OUR WESTERN PICKS</span>
+                    <p>Four delicious choices from our kitchen.</p>
+                </div>
+
+                <div class="menu-product-grid reveal" id="western-featured"></div>
+
+                <div id="western-subcategories"></div>
+
+            </div>
+
+            <!-- BEVERAGES -->
+            <div class="menu-panel"
+                id="beverages-panel"
+                role="tabpanel"
+                hidden="hidden">
+
+                <div class="menu-category-heading reveal">
+                    <div>
+                        <p class="eyebrow">03 / DRINKS SELECTION</p>
+                        <h2>Refreshing <em>Sips</em></h2>
+                    </div>
+
+                    <p>
+                        The perfect drink to complete
+                        your favourite meal.
+                    </p>
+                </div>
+
+                <div class="menu-featured-heading reveal">
+                    <span>OUR DRINKS PICKS</span>
+                    <p>Four refreshing drinks to get you started.</p>
+                </div>
+
+                <div class="menu-product-grid reveal" id="beverages-featured"></div>
+
+                <div id="beverages-subcategories"></div>
+
+            </div>
+
+            <p class="menu-cart-message"
+                id="menu-cart-message"
+                role="status"
+                aria-live="polite"></p>
+
+            <div class="menu-order-link reveal">
+                <p>Found something you love?</p>
+                <a href="ordering.html" class="btn-primary">
+                    CONTINUE TO ORDERING ↗
+                </a>
+            </div>
+
+        </section>
+
+        <section class="menu-note reveal">
+            <p>
+                Please inform our team of any food allergies
+                or dietary requirements before ordering.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-name">#Lapar.</span>
+                    <span class="brand-subtitle">CAFE</span>
+                </a>
+
+                <p>
+                    Good food. Great mood.
+                    Your favourite place for Western
+                    and local fusion flavours.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>YOUR EXPERIENCE</h4>
+                <a href="ordering.html">Online Ordering</a>
+                <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                <a href="perfect-pairing.html">Perfect Pairing</a>
+                <a href="calorie-checker.html">Calorie Checker</a>
+                <a href="loyalty.html">#Lapar Rewards</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>GET IN TOUCH</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="celebrations.html">Celebrations</a>
+                <a href="reviews.html">Customer Reviews</a>
+                <a href="group.html">Group Members</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 #Lapar. Cafe. All Rights Reserved.</p>
+
+            <p>
+                Disclaimer: This website is not the official website
+                of any existing company. It was developed solely for
+                educational purposes as part of the IMD318 group project
+                to learn XHTML and CSS.
+            </p>
+
+            <p>
+                Recommended Browser: Google Chrome (latest version) |
+                Recommended Screen Resolution: 1920 × 1080 pixels |
+                Last Updated: 23 December 2026.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/scroll-reveal.js" defer="defer"></script>
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+
+</body>
+</html>

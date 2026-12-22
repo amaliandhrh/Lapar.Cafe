@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="#Lapar Cafe, Western Food, Local Food, Fusion Cafe, Food and Beverage" />
+    <meta name="description" content="#Lapar. Cafe offers a modern dining experience with delicious Western and local fusion dishes." />
+    <meta name="author" content="IMD318 Group Project - #Lapar. Cafe" />
+
+    <title>Your Cart | #Lapar. Cafe</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+            <span>#Lapar.Cafe #Lapar.Cafe</span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="nav-wrap">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">#Lapar.</span>
+                <span class="brand-subtitle">CAFE</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="loyalty.html">Rewards</a>
+
+                <!-- EXPLORE DROPDOWN -->
+                <div class="nav-dropdown">
+
+                    <a href="#" class="dropdown-trigger">
+                        Explore <span></span>
+                    </a>
+
+                    <div class="dropdown-content">
+                        <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                        <a href="calorie-checker.html">Calorie Checker</a>
+                        <a href="perfect-pairing.html">Perfect Pairing</a>
+                        <a href="celebrations.html">Celebrations</a>
+                        <a href="reviews.html">Customer Reviews</a>
+                    </div>
+
+                </div>
+
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="ordering.html" class="nav-order">Order Now ↗</a>
+
+        </div>
+    </header>
+
+    <!-- CART HERO -->
+    <section class="cart-hero reveal">
+        <div>
+            <p class="eyebrow">ALMOST THERE!</p>
+            <h1>Your <span>Shopping Cart.</span></h1>
+            <p>Take a look at your picks before checking out.</p>
+        </div>
+
+        <div class="cart-hero-decoration">#L</div>
+    </section>
+
+    <!-- CART CONTENT -->
+    <main class="cart-page-section reveal">
+
+        <div class="cart-page-layout">
+
+            <!-- LEFT: CART ITEMS -->
+            <section class="cart-items-section">
+
+                <div class="cart-section-heading reveal-left">
+                    <div>
+                        <p class="eyebrow">YOUR SELECTION</p>
+                        <h2>Order Summary</h2>
+                    </div>
+
+                    <button type="button" class="clear-cart-btn" id="clear-cart-btn">
+                        Clear Cart
+                    </button>
+                </div>
+
+                <!-- ORDER METHOD -->
+                <div class="cart-method-display reveal">
+
+                    <span class="cart-method-icon" id="cart-method-icon">🚗</span>
+
+                    <div class="cart-method-info">
+                        <small>ORDER METHOD</small>
+                        <strong id="cart-method-name">Delivery</strong>
+                    </div>
+
+                    <button type="button"
+                            class="change-method-btn"
+                            id="change-method-btn"
+                            aria-expanded="false">
+                        Change
+                    </button>
+
+                </div>
+
+                <!-- ORDER METHOD OPTIONS -->
+                <div class="cart-method-options" id="cart-method-options" hidden="hidden">
+
+                    <p class="method-options-heading">Choose your order method</p>
+
+                    <div class="method-options-grid">
+
+                        <button type="button"
+                                class="method-option"
+                                data-method="Delivery">
+
+                            <span class="method-option-icon">🚗</span>
+
+                            <span>
+                                <strong>Delivery</strong>
+                                <small>Get your food delivered</small>
+                            </span>
+
+                            <span class="method-check">✓</span>
+
+                        </button>
+
+                        <button type="button"
+                                class="method-option"
+                                data-method="Self Pickup">
+
+                            <span class="method-option-icon">🛍️</span>
+
+                            <span>
+                                <strong>Self Pickup</strong>
+                                <small>Collect your order at the café</small>
+                            </span>
+
+                            <span class="method-check">✓</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- CART ITEMS WILL APPEAR HERE -->
+                <div class="cart-items-container" id="cart-items-container">
+                    <!-- JavaScript inserts cart items here -->
+                </div>
+
+                <!-- EMPTY CART -->
+                <div class="empty-cart" id="empty-cart" hidden="hidden">
+
+                    <div class="empty-cart-icon">🛒</div>
+
+                    <h3>Your cart is looking a little empty.</h3>
+
+                    <p>
+                        Looks like you haven't added anything delicious yet.
+                        Let's find something you'll love!
+                    </p>
+
+                    <a href="ordering.html" class="btn-primary">
+                        Explore Our Menu ↗
+                    </a>
+
+                </div>
+
+                <!-- CONTINUE SHOPPING -->
+                <a href="ordering.html" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </section>
+
+            <!-- RIGHT: PRICE SUMMARY -->
+            <aside class="cart-summary-section reveal-right">
+
+                <div class="cart-summary-card">
+
+                    <p class="eyebrow">THE TOTAL</p>
+                    <h2>Price Summary</h2>
+
+                    <div class="summary-line">
+                        <span>Items</span>
+                        <span id="summary-item-count">0</span>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Subtotal</span>
+                        <span id="summary-subtotal">RM0.00</span>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Delivery Fee</span>
+                        <span id="summary-delivery">RM0.00</span>
+                    </div>
+
+                    <p class="delivery-note" id="delivery-note">
+                        Delivery fee will be confirmed at checkout.
+                    </p>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-total">
+                        <strong>Estimated Total</strong>
+                        <strong id="summary-total">RM0.00</strong>
+                    </div>
+
+                    <a href="checkout.html"
+                       class="checkout-btn"
+                       id="checkout-btn">
+                        Proceed to Checkout →
+                    </a>
+
+                    <div class="cart-summary-note">
+                        <span>♡</span>
+                        <p>Made with love. Served with satisfaction.</p>
+                    </div>
+
+                </div>
+
+                <!-- SMALL NOTE -->
+                <div class="cart-side-note reveal">
+                    <span>GOOD FOOD, GOOD MOOD.</span>
+                    <p>
+                        Double-check your items and quantities
+                        before moving to checkout.
+                    </p>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- TOAST -->
+    <div class="cart-toast" id="cart-toast"></div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-name">#Lapar.</span>
+                    <span class="brand-subtitle">CAFE</span>
+                </a>
+
+                <p>
+                    Good food. Great mood.
+                    Your favourite place for Western
+                    and local fusion flavours.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="story.html">Our Story</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="promotions.html">Promotions</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>YOUR EXPERIENCE</h4>
+                <a href="ordering.html">Online Ordering</a>
+                <a href="build-your-own-meal.html">Build Your Own Meal</a>
+                <a href="perfect-pairing.html">Perfect Pairing</a>
+                <a href="calorie-checker.html">Calorie Checker</a>
+                <a href="loyalty.html">#Lapar Rewards</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>GET IN TOUCH</h4>
+                <a href="contact.html">Contact Us</a>
+                <a href="celebrations.html">Celebrations</a>
+                <a href="reviews.html">Customer Reviews</a>
+                <a href="group.html">Group Members</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 #Lapar. Cafe. All Rights Reserved.</p>
+
+            <p>
+                Disclaimer: This website is not the official website
+                of any existing company. It was developed solely for
+                educational purposes as part of the IMD318 group project
+                to learn XHTML and CSS.
+            </p>
+
+            <p>
+                Recommended Browser: Google Chrome (latest version) |
+                Recommended Screen Resolution: 1920 × 1080 pixels |
+                Last Updated: 23 December 2026.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/scroll-reveal.js" defer="defer"></script>
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+
+</body>
+</html>
